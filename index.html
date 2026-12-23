@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>llm-roadmap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>llm-roadmap</h1>
+    <p>A checklist for getting comfortable with LLM engineering, in the order that tends to work. Tick what you can already explain or have built. Progress stays in this browser.</p>
+  </header>
+
+  <div class="layout">
+    <aside class="panel">
+      <div class="ring-wrap">
+        <svg id="ring" viewBox="0 0 120 120" role="img" aria-label="Overall progress"></svg>
+        <div class="ring-text"><b id="pct">0%</b><span id="count">0 of 0</span></div>
+      </div>
+
+      <div class="next" id="next"></div>
+
+      <label class="find">Filter topics
+        <input id="q" type="search" placeholder="attention, lora, rag...">
+      </label>
+
+      <div class="tools">
+        <button id="export" type="button">Export JSON</button>
+        <button id="import" type="button">Import JSON</button>
+        <button id="reset" type="button" class="danger">Reset</button>
+        <input id="file" type="file" accept="application/json,.json" hidden>
+      </div>
+      <p id="msg" class="msg" role="status"></p>
+    </aside>
+
+    <main id="sections"></main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
